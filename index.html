@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 Project</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Advanced Styling & JavaScript</h1>
+        <p>Internship Task - 3</p>
+    </header>
+
+    <!-- Quiz Section -->
+    <section class="quiz-section">
+
+        <h2>JavaScript Quiz</h2>
+
+        <div class="quiz-box">
+
+            <h3 id="question">Question Here</h3>
+
+            <div id="answers"></div>
+
+            <button id="nextBtn">Next Question</button>
+
+            <p id="score"></p>
+
+        </div>
+    </section>
+
+    <!-- API Section -->
+    <section class="api-section">
+
+        <h2>Random Joke API</h2>
+
+        <div class="joke-box">
+
+            <p id="joke">Click the button to load a joke.</p>
+
+            <button onclick="getJoke()">Get Joke</button>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
